@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="TextAnalyzer">
+    <resource name="FSharpSignatureData.TextAnalyzer" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.TextAnalyzer" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.TextAnalyzer" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.TextAnalyzer" action="remove"></resource>
+    <resource name="FSharpOptimizationData.TextAnalyzer" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.TextAnalyzer" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.TextAnalyzer" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.TextAnalyzer" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.TextAnalyzer" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.TextAnalyzer" action="remove"></resource>
+  </assembly>
+</linker>

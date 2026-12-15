@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "XptMwdmlWMo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hussein\\Desktop\\PL_Repo\\TextAnalyzer.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hussein\\.nuget\\packages\\fsharp.core\\10.1.405\\fsharp.core.10.1.405.nupkg.sha512"
+  ],
+  "logs": []
+}
